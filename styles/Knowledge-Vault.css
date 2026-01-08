@@ -113,4 +113,73 @@ background-image: url("../assets/hero-bg.png");
     margin-bottom: 30px;
 }
 
+.problem-text {
+       width: 81%; 
+     max-width: 827px;
+    text-align: center;
+    margin: 0 auto;
+    border: 1px solid red;
+}
+
+.problem-text h2{
+    margin-top: 50px;
+    font-size: 51px;
+    margin-bottom: 10px;
+}
+
+.problem-text p{
+      
+   
+    font-weight: 150;
+    font-size: 15px;
+    font-style: Regular;
+    line-height: 25px;
+    margin-bottom: 30px;
+
+}
+
+
+.problem-card{
+
+    display: flex;
+    justify-content: space-around;
+    gap: 24px;
+    padding: 0 120px;
+
+}
+
+.card{
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    padding: 35px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.card:hover{
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.card img{
+    margin-top: 30px;
+    width: 45x;
+    width: 45px;
+   
+    margin-bottom: 15px;
+}
  
+.card h4{
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.card p{
+
+      font-weight: 150;
+    font-size: 15px;
+    font-style: Regular;
+    line-height: 25px;
+    margin-bottom: 30px;
+}
+    
