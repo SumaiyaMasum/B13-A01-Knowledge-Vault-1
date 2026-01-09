@@ -227,5 +227,41 @@ background-image: url("../assets/hero-bg.png");
 
      margin-top: 20px;
      
+}
 
+.access{
+
+    padding: 80px 100px;
+     width: 81%; 
+     max-width: 1300px;
+    text-align: center;
+    margin: 0 auto;
+    border: 1px solid red;
+
+   background-color: #ebeced;
+}
+
+.early-access h2{
+
+       font-size: 40px;
+    line-height: 48px;
+    font-weight: 700px;
+    margin-bottom: 15px;
+     
+}
+
+.early-access p{
+
+
+    font-size: 15px;
+    line-height: 20px;
+    font-weight: 300px;
+    color:#627382;
+     margin-bottom: 30px;
+     text-align: center;
+
+}
+
+.early-access .early p{
+    margin-top: 15px;
 }
