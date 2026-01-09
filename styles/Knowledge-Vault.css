@@ -111,6 +111,7 @@ background-image: url("../assets/hero-bg.png");
     font-style: Regular;
     line-height: 25px;
     margin-bottom: 30px;
+    
 }
 
 .problem-text {
@@ -128,13 +129,15 @@ background-image: url("../assets/hero-bg.png");
 }
 
 .problem-text p{
-      
+    
    
-    font-weight: 150;
     font-size: 15px;
-    font-style: Regular;
-    line-height: 25px;
-    margin-bottom: 30px;
+    line-height: 20px;
+    font-weight: 300px;
+    color:#627382;
+     margin-bottom: 30px;
+     text-align: center;
+
 
 }
 
@@ -176,11 +179,14 @@ background-image: url("../assets/hero-bg.png");
 
 .card p{
 
-      font-weight: 150;
+    
     font-size: 15px;
-    font-style: Regular;
-    line-height: 25px;
-    margin-bottom: 30px;
+    line-height: 20px;
+    font-weight: 300px;
+    color:#627382;
+     margin-bottom: 30px;
+     text-align: center;
+
 }
 
 .solution{
@@ -265,3 +271,50 @@ background-image: url("../assets/hero-bg.png");
 .early-access .early p{
     margin-top: 15px;
 }
+
+
+.footer{
+    margin-top: 120px;
+    background-color:  var(--Style, rgba(0, 25, 49, 1));
+    color: #FFFFFF;
+    padding: 60px 120px 60px 120px;
+   
+}
+
+.footer-logo{
+    
+    display: flex;
+     align-items: center;
+     justify-content: space-between;
+}
+
+.footer-logo h4{
+
+    font-size: 15px;
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+.footer-bottom{
+
+    text-align: center;
+}
+
+
+.footer-bottom hr{
+    border: 0;
+    margin-top: 90px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 30px;
+}
+
+.footer-bottom p{
+
+    margin-top: 60px;
+
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+
+
